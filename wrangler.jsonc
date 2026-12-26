@@ -1,0 +1,13 @@
+{
+  "$schema": "https://raw.githubusercontent.com/cloudflare/workers-sdk/main/packages/wrangler/config-schema.json",
+  "name": "productflow-seller",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-20",
+  "observability": { "enabled": true },
+  "kv_namespaces": [
+    { "binding": "PRODUCT_CONFIG","id": "99036862e69b40068e1cfc8373861369" }
+  ],
+  "vars": {
+    "FROM_EMAIL": "delivered@mail.parenteenlogic.com"
+  }
+}
